@@ -6,9 +6,9 @@ Players need a single resource that can be used to learn how to play the game, w
 ### Potential Domain Objects 
 * **Instructional Posts:** Locally or externally hosted guides that can be voted and commented on. 
 * **Feedback Posts:** Clips (Youtube videos) uploaded by members who want feedback on their own play. These can also be commented on by either coaches or members. 
-* **Comments: **Feedback made by users on posts, both Instructional Posts and Feedback Posts.
-* **Votes: **Users can vote on the quality and helpfulness of comments and instructional posts. Votes can be interpreted differently depending on the human-user relationship. For example, a member can vote on a coaches' comment to let them know if it was helpful or not. 
-* **Tags: **Coaches and users can categorize content with tags on what the post is related to. For example, "tips" "hero selection" "aiming" "positioning". This can help all 3 types of users search for content relevant to their needs and abilities. 
+* **Comments:** Feedback made by users on posts, both Instructional Posts and Feedback Posts.
+* **Votes:** Users can vote on the quality and helpfulness of comments and instructional posts. Votes can be interpreted differently depending on the human-user relationship. For example, a member can vote on a coaches' comment to let them know if it was helpful or not. 
+* **Tags:** Coaches and users can categorize content with tags on what the post is related to. For example, "tips" "hero selection" "aiming" "positioning". This can help all 3 types of users search for content relevant to their needs and abilities. 
 
 ## Potential Human Users
 Potential human users can be categorized into at least 3 classes. 
