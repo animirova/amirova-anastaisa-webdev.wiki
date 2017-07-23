@@ -4,11 +4,11 @@ Overwatch is a 6v6 objective, team-based competitive shooting game released last
 Players need a single resource that can be used to learn how to play the game, whether they are novices or more experienced. However, there also needs to be a way to determine what content is helpful. The goal is to do this in a crowd-sourced way, so that user-decided "helpful" content can be up-voted and submitted content can be commented on. There is also incentive for more experienced players to give advice and coaching to novices, as it can help build reputation in online communities like Twitch.tv and Youtube.
 
 ### Potential Domain Objects 
-* Instructional Posts: Locally or externally hosted guides that can be voted and commented on. 
-* Feedback Posts: Clips (Youtube videos) uploaded by members who want feedback on their own play. These can also be commented on by either coaches or members. 
-* Comments: Feedback made by users on posts, both Instructional Posts and Feedback Posts.
-* Votes: Users can vote on the quality and helpfulness of comments and instructional posts. Votes can be interpreted differently depending on the human-user relationship. For example, a member can vote on a coaches' comment to let them know if it was helpful or not. 
-* Tags: Coaches and users can categorize content with tags on what the post is related to. For example, "tips" "hero selection" "aiming" "positioning". This can help all 3 types of users search for content relevant to their needs and abilities. 
+* **Instructional Posts:** Locally or externally hosted guides that can be voted and commented on. 
+* **Feedback Posts:** Clips (Youtube videos) uploaded by members who want feedback on their own play. These can also be commented on by either coaches or members. 
+* **Comments: **Feedback made by users on posts, both Instructional Posts and Feedback Posts.
+* **Votes: **Users can vote on the quality and helpfulness of comments and instructional posts. Votes can be interpreted differently depending on the human-user relationship. For example, a member can vote on a coaches' comment to let them know if it was helpful or not. 
+* **Tags: **Coaches and users can categorize content with tags on what the post is related to. For example, "tips" "hero selection" "aiming" "positioning". This can help all 3 types of users search for content relevant to their needs and abilities. 
 
 ## Potential Human Users
 Potential human users can be categorized into at least 3 classes. 
